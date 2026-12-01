@@ -1,0 +1,7 @@
+label	region	abbreviation	definition	voxels_1mm	voxels_3mm_analyzed
+1	Rostral anterior cingulate cortex	rACC	Schaefer-400 (7-network) parcels whose most frequent AAL3 label is ACC_pre: LH_Default_PFC_9, RH_Default_PFCdPFCm_3	8171	302
+2	Anterior insula		Parcels whose most frequent AAL3 label is Insula, in the SalVentAttn (FrOperIns) or Cont (PFCv) networks: LH_SalVentAttn_FrOperIns_2-7, LH_Cont_PFCv_1, RH_SalVentAttn_FrOperIns_1-6, RH_Cont_PFCv_1	27227	1016
+3	Amygdala		Melbourne Subcortex Atlas scale 1 (Tian S1) AMY, left and right	6200	229
+4	Ventral striatum		Melbourne Subcortex Atlas scale 1 (Tian S1) NAc, left and right	4288	166
+5	Dorsal anterior cingulate cortex	dACC	Schaefer-400 (7-network) parcels whose most frequent AAL3 label is ACC_sup: LH_Cont_Cing_1, LH_Default_PFC_12, RH_Cont_PFCmp_1, RH_Default_PFCdPFCm_6	9607	340
+6	Posterior insula		Parcels whose most frequent AAL3 label is Insula, in the SomMot network: LH_SomMot_4, RH_SomMot_4, RH_SomMot_5, RH_SomMot_6	5008	180
